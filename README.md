@@ -1,25 +1,21 @@
-# Autopilot — visual recreation
+# كافيه بحر — Website Template
+موقع عربي RTL متجاوب، مبني على قالب B7R السينمائي الداكن.
 
-A responsive, single-page recreation inspired by the supplied reference video.
-
-## Run
-Open `index.html` in a modern browser, or serve this folder with any static server.
-
-Example:
+## التشغيل
+افتح `index.html` مباشرة، أو شغّل خادماً محلياً:
 ```bash
 python -m http.server 8000
 ```
-Then visit `http://localhost:8000`.
 
-## Included
-- Cinematic dark hero with floating glass ticker cards
-- Sticky scroll-story with 3 changing scenes and a CSS-built phone mockup
-- Animated illustrative metrics
-- Creator/monetization section
-- FAQ accordion, responsive navigation, footer
-- Mobile responsive layout and reduced-motion support
+## الملفات
+- `index.html` بنية الموقع ومحتواه
+- `styles.css` التصميم والحركات والاستجابة
+- `script.js` القائمة المتنقلة، فلترة المنيو، وتأثيرات الظهور
 
-## Important
-This is a visual demo only. All portfolio values, percentages, balances, and revenue figures are fictional placeholders. It does not connect to brokerages, collect credentials, or execute transactions. It is an independent recreation and is not affiliated with Autopilot.
+## قبل النشر
+1. استبدل العنوان ورقم الهاتف وساعات العمل في قسم «زورنا».
+2. راجع أسماء المشروبات والأسعار لتطابق المنيو الحقيقي.
+3. استبدل روابط الصور بصور الكافيه الأصلية عند توفرها.
+4. اربط نموذج حجز أو واتساب أو نظام طلبات حقيقي إذا احتجت ذلك.
 
-Images are loaded from Unsplash URLs and require an internet connection.
+الأسعار والبيانات الحالية تجريبية، وروابط الصور تتطلب اتصال إنترنت.

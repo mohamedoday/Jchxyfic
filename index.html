@@ -1,131 +1,95 @@
 <!doctype html>
-<html lang="en">
+<html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#080909" />
-  <meta name="description" content="Autopilot — a cinematic concept landing page recreation." />
-  <title>Autopilot — Launch your strategy</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071719">
+  <meta name="description" content="بحر — مساحة للقهوة والهدوء واللحظات الحلوة.">
+  <title>بحر | قهوة على مزاجك</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="grain"></div>
-  <header class="topbar">
-    <a class="brand" href="#top" aria-label="Autopilot home"><span class="brand-mark">◉</span><span>Autopilot</span></a>
-    <nav class="desktop-nav">
-      <a href="#how">How it works</a><a href="#creators">For creators</a><a href="#faq">FAQ</a>
+  <div class="noise"></div>
+  <header class="nav" id="top">
+    <a class="logo" href="#top" aria-label="بحر"><span class="logo-symbol">ب</span><span>بَحـر<small>COFFEE HOUSE</small></span></a>
+    <nav class="nav-links">
+      <a href="#story">حكايتنا</a><a href="#menu">القائمة</a><a href="#space">المكان</a><a href="#visit">زورنا</a>
     </nav>
-    <div class="nav-actions">
-      <button class="menu-button" id="menuToggle">Menu <span>☰</span></button>
-      <a class="launch-button" href="#launch">Launch a Fund <span>↗</span></a>
+    <div class="nav-side">
+      <a class="nav-cta" href="#menu">اكتشف القائمة <span>↙</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة">☰</button>
     </div>
   </header>
-  <div class="mobile-menu" id="mobileMenu">
-    <a href="#how">How it works</a><a href="#creators">For creators</a><a href="#faq">FAQ</a><a href="#launch">Launch a Fund ↗</a>
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#story">حكايتنا</a><a href="#menu">القائمة</a><a href="#space">المكان</a><a href="#visit">زورنا</a>
   </div>
 
-  <main id="top">
-    <section class="hero scene" data-scene="hero">
-      <div class="hero-copy">
-        <div class="eyebrow"><span class="pulse"></span> A new way to invest together</div>
-        <h1>Instant access to<br>the world's <em>capital.</em></h1>
-        <p>Become a Pilot and bring your investment strategy to life. Build a community around the way you see the world.</p>
-        <div class="hero-ctas"><a class="launch-button large" href="#launch">Launch a Fund <span>↗</span></a><a class="text-link" href="#how">Explore how it works <span>↓</span></a></div>
+  <main>
+    <section class="hero">
+      <div class="hero-photo"></div><div class="hero-vignette"></div>
+      <div class="hero-content reveal">
+        <div class="eyebrow"><i></i> قهوة • هدوء • تفاصيل</div>
+        <h1>خلّي يومك<br>يمشي على <em>موجتنا.</em></h1>
+        <p>مو مجرد فنجان قهوة... بحر مساحة تهدأ بيها، تلتقي بالناس اللي تحبهم، وتعيش لحظتك على راحتك.</p>
+        <div class="hero-actions"><a class="btn-primary" href="#menu">شوف قائمتنا <span>↙</span></a><a class="btn-quiet" href="#story">اكتشف بحر <span>↓</span></a></div>
       </div>
-      <div class="hero-visual">
-        <div class="hero-image"></div>
-        <div class="floating-card ticker ticker-a"><span class="ticker-icon green">A</span><span><b>AAPL</b><small>Apple Inc.</small></span><strong>+2.84%</strong></div>
-        <div class="floating-card ticker ticker-b"><span class="ticker-icon blue">N</span><span><b>NVDA</b><small>NVIDIA Corp.</small></span><strong>+4.16%</strong></div>
-        <div class="floating-card ticker ticker-c"><span class="ticker-icon orange">A</span><span><b>AMZN</b><small>Amazon.com</small></span><strong>+1.92%</strong></div>
-        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-        <div class="hero-caption"><span>01 / 04</span><span>Ideas move markets.</span></div>
-      </div>
-      <div class="scroll-cue"><span></span> Scroll to explore</div>
+      <div class="hero-bottom"><span>01 — 04</span><span class="hero-note">خذ نفس... أنت وصلت بحر</span><span class="scroll-label">انزل واكتشف <b>↓</b></span></div>
+      <div class="hero-stamp"><span>EST.</span><b>BAHR</b><span>GOOD MOMENTS</span></div>
     </section>
 
-    <section class="intro-strip">
-      <p>Not just another portfolio.</p><h2>A platform for people<br>with a point of view.</h2>
-      <div class="strip-note">Your strategy.<br>Your community.<br>Your next chapter.</div>
+    <section class="manifesto" id="story">
+      <div class="manifesto-label">فلسفتنا <span>01 / 04</span></div>
+      <div class="manifesto-main"><p class="small-kicker">أهلاً بيك في بحر</p><h2>بعض الأماكن<br>تدخلها... وبعضها<br><em>تحسّها.</em></h2></div>
+      <div class="manifesto-aside"><p>صممنا بحر حتى يكون أكثر من مكان تشرب بيه قهوتك. مكان يجمع الذوق، الراحة، والتفاصيل الصغيرة اللي تصنع فرق كبير.</p><a href="#space" class="under-link">تعرّف على المكان <span>↙</span></a></div>
     </section>
 
-    <section class="story" id="how">
-      <div class="story-sticky">
-        <div class="story-backdrop" id="storyBackdrop"></div>
-        <div class="story-shade"></div>
-        <div class="story-topline"><span>THE AUTOPILOT EXPERIENCE</span><span>SCROLL TO DISCOVER <b>↓</b></span></div>
-        <div class="story-content">
-          <div class="step-label" id="stepLabel">STEP 01</div>
-          <h2 id="stepTitle">Pick your<br><em>stocks.</em></h2>
-          <p id="stepText">Your investing strategy, your rules. Choose the companies and ideas that matter to you.</p>
-          <div class="step-progress"><span class="active"></span><span></span><span></span></div>
-        </div>
-        <div class="phone-scene" id="phoneScene">
-          <div class="phone">
-            <div class="phone-island"></div>
-            <div class="phone-screen">
-              <div class="phone-head"><span>9:41</span><span>•••</span></div>
-              <div class="phone-title">Your portfolio</div>
-              <div class="phone-total">$24,680<span>+8.42% this month</span></div>
-              <svg class="mini-chart" viewBox="0 0 260 90" preserveAspectRatio="none"><defs><linearGradient id="chartFill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#9ce5bd" stop-opacity=".32"/><stop offset="1" stop-color="#9ce5bd" stop-opacity="0"/></linearGradient></defs><path d="M0 70 C20 62 24 67 40 54 S64 59 82 43 S103 52 122 34 S148 43 164 26 S185 35 202 18 S230 27 260 4 L260 90 L0 90Z" fill="url(#chartFill)"/><path d="M0 70 C20 62 24 67 40 54 S64 59 82 43 S103 52 122 34 S148 43 164 26 S185 35 202 18 S230 27 260 4" fill="none" stroke="#9ce5bd" stroke-width="2.5"/></svg>
-              <div class="phone-tabs"><span class="selected">Overview</span><span>Holdings</span><span>Activity</span></div>
-              <div class="holding"><i class="coin c1">A</i><span>Apple <small>AAPL</small></span><b>$4,280</b></div>
-              <div class="holding"><i class="coin c2">N</i><span>NVIDIA <small>NVDA</small></span><b>$3,920</b></div>
-              <div class="holding"><i class="coin c3">M</i><span>Microsoft <small>MSFT</small></span><b>$2,740</b></div>
-              <button class="phone-action">Explore portfolio</button>
-            </div>
-          </div>
-          <div class="glass-tag tag-left">AAPL <b>+2.8%</b></div><div class="glass-tag tag-right">NVDA <b>+4.1%</b></div>
-        </div>
+    <section class="feature">
+      <div class="feature-image"></div><div class="feature-overlay"></div>
+      <div class="feature-copy reveal"><span class="section-tag">THE BAHR EXPERIENCE</span><h2>كل رشفة<br>إلها <em>حكاية.</em></h2><p>من أول ريحة البن، إلى آخر لحظة تقضيها ويانه. نهتم بالتفاصيل حتى تستمتع بالتجربة كلها.</p><a href="#menu" class="outline-link">اكتشف النكهات <span>↙</span></a></div>
+      <div class="feature-card"><span class="card-top">BAHR SIGNATURE</span><div class="cup-art"><div class="cup-steam"></div><div class="cup"><i></i></div><div class="saucer"></div></div><div class="card-bottom"><b>مزاج بحر</b><span>لحظتك المفضلة تبدأ هنا</span></div></div>
+    </section>
+
+    <section class="menu-section" id="menu">
+      <div class="menu-heading reveal"><div><span class="section-tag dark-tag">MADE WITH CARE</span><h2>اختار <em>مزاجك.</em></h2></div><p>من القهوة الكلاسيكية إلى مشروباتنا المميزة، أكو شي حلو ينتظرك.</p></div>
+      <div class="menu-tabs" role="tablist" aria-label="تصنيفات القائمة">
+        <button class="active" data-filter="all">الكل</button><button data-filter="coffee">قهوة</button><button data-filter="cold">بارد</button><button data-filter="sweet">حلا</button>
       </div>
-      <div class="story-scroll">
-        <article class="story-trigger" data-step="0"></article>
-        <article class="story-trigger" data-step="1"></article>
-        <article class="story-trigger" data-step="2"></article>
+      <div class="menu-grid">
+        <article class="menu-item reveal" data-category="coffee"><div class="menu-thumb thumb-espresso"></div><div class="item-meta"><span>01 / HOT</span><span>قهوة</span></div><div class="item-title"><h3>إسبريسو</h3><b>٣,٥٠٠ د.ع</b></div><p>جرعة مركّزة من البن الغني بالنكهة.</p></article>
+        <article class="menu-item reveal" data-category="coffee"><div class="menu-thumb thumb-latte"></div><div class="item-meta"><span>02 / HOT</span><span>قهوة</span></div><div class="item-title"><h3>لاتيه</h3><b>٥,٠٠٠ د.ع</b></div><p>إسبريسو متوازن مع حليب ناعم.</p></article>
+        <article class="menu-item reveal" data-category="cold"><div class="menu-thumb thumb-iced"></div><div class="item-meta"><span>03 / COLD</span><span>بارد</span></div><div class="item-title"><h3>آيسد لاتيه</h3><b>٥,٥٠٠ د.ع</b></div><p>انتعاش القهوة الباردة بكل رشفة.</p></article>
+        <article class="menu-item reveal" data-category="cold"><div class="menu-thumb thumb-matcha"></div><div class="item-meta"><span>04 / COLD</span><span>بارد</span></div><div class="item-title"><h3>آيس ماتشا</h3><b>٦,٠٠٠ د.ع</b></div><p>ماتشا ناعمة بلمسة منعشة.</p></article>
+        <article class="menu-item reveal" data-category="sweet"><div class="menu-thumb thumb-cake"></div><div class="item-meta"><span>05 / SWEET</span><span>حلا</span></div><div class="item-title"><h3>تشيز كيك</h3><b>٦,٥٠٠ د.ع</b></div><p>قوام كريمي وطعم يكمّل قهوتك.</p></article>
+        <article class="menu-item reveal" data-category="sweet"><div class="menu-thumb thumb-croissant"></div><div class="item-meta"><span>06 / SWEET</span><span>حلا</span></div><div class="item-title"><h3>كرواسون</h3><b>٤,٠٠٠ د.ع</b></div><p>طبقات هشة ومخبوزة لوقت القهوة.</p></article>
+      </div>
+      <p class="menu-footnote">* الأسعار والأصناف المعروضة أمثلة قابلة للتعديل حسب قائمة الكافيه الفعلية.</p>
+    </section>
+
+    <section class="space-section" id="space">
+      <div class="space-photo"></div><div class="space-shade"></div>
+      <div class="space-head reveal"><span class="section-tag">A PLACE TO PAUSE</span><h2>مساحتك...<br><em>على راحتك.</em></h2></div>
+      <div class="space-bottom"><p>لقعدة هادئة، سوالف طويلة، أو لحظة خاصة إلك. اختار مكانك وخلي الباقي علينا.</p><span>BAHR / YOUR SECOND PLACE</span></div>
+    </section>
+
+    <section class="gallery">
+      <div class="gallery-title"><span class="section-tag dark-tag">LITTLE MOMENTS</span><h2>تفاصيل <em>تحبها.</em></h2><p>كل زاوية، كل فنجان، وكل لحظة... جزء من حكاية بحر.</p></div>
+      <div class="gallery-grid">
+        <div class="gallery-img g1"><span>01 — SLOW MORNINGS</span></div><div class="gallery-img g2"><span>02 — YOUR COFFEE</span></div><div class="gallery-img g3"><span>03 — GOOD COMPANY</span></div>
       </div>
     </section>
 
-    <section class="numbers-section">
-      <div class="section-kicker">A BIGGER PICTURE</div>
-      <div class="numbers-heading"><h2>Good ideas deserve<br><em>a bigger audience.</em></h2><p>Bring your investment approach to a community that believes in your perspective.</p></div>
-      <div class="number-grid">
-        <div><strong data-count="12.3" data-suffix="B">$0B</strong><span>Capital represented*</span></div>
-        <div><strong data-count="10.1" data-suffix="M">$0M</strong><span>Community reach*</span></div>
-        <div><strong data-count="1.6" data-suffix="B">$0B</strong><span>Assets tracked*</span></div>
-      </div>
-      <div class="people-row"><span>Built for ambitious thinkers</span><div class="avatar-stack"><i>WB</i><i>KG</i><i>JM</i><i>+</i></div><span>And the people who follow them.</span></div>
-      <small class="disclaimer">*Illustrative design figures for this demo, not verified platform statistics.</small>
-    </section>
-
-    <section class="monetize scene" id="creators">
-      <div class="monetize-image"></div><div class="monetize-overlay"></div>
-      <div class="monetize-content"><div class="section-kicker">STEP 03 — MAKE IT YOURS</div><h2>Monetize your<br><em>strategy.</em></h2><p>Turn your research, point of view, and track record into a product your audience can follow.</p><a class="outline-button" href="#launch">Discover the possibilities <span>↗</span></a></div>
-      <div class="revenue-card"><small>ILLUSTRATIVE CREATOR REVENUE</small><strong>$10,000,000<span>/yr</span></strong><div class="revenue-line"><i></i></div><span>With 50,000 subscribers</span></div>
-    </section>
-
-    <section class="launch-section" id="launch">
-      <div class="launch-copy"><div class="section-kicker">YOUR NEXT MOVE</div><h2>Make your strategy<br><em>go further.</em></h2><p>Explore the Autopilot concept and see how a creator-led investing experience could come together.</p><a class="launch-button large" href="#faq">Explore the experience <span>↗</span></a></div>
-      <div class="launch-art"><div class="launch-orb"></div><div class="launch-mini-card"><span class="mini-dot"></span><span>Strategy overview</span><b>Demo mode</b><div class="bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div>
-    </section>
-
-    <section class="faq-section" id="faq">
-      <div><div class="section-kicker">GOOD TO KNOW</div><h2>Questions,<br><em>answered.</em></h2></div>
-      <div class="faq-list">
-        <details open><summary>What is Autopilot? <span>+</span></summary><p>Autopilot is presented here as a concept for a creator-led investing platform. This recreation is a visual demo and is not connected to a financial institution.</p></details>
-        <details><summary>Who is this experience for? <span>+</span></summary><p>The concept is designed around creators, communities, and people interested in learning how investment strategies can be presented online.</p></details>
-        <details><summary>Can I connect a brokerage account? <span>+</span></summary><p>No. This demo does not collect credentials, connect to brokerages, or place trades.</p></details>
-        <details><summary>Are the numbers real? <span>+</span></summary><p>No. All balances, performance figures, and revenue examples shown here are illustrative placeholders.</p></details>
-      </div>
+    <section class="visit" id="visit">
+      <div class="visit-copy reveal"><span class="section-tag">COME SAY HELLO</span><h2>ننتظرك<br><em>ببحر.</em></h2><p>تعال جرّب قهوتنا، اختار مكانك، وخلي يومك أحلى.</p><a class="btn-primary" href="#contact">خلّينا على تواصل <span>↙</span></a></div>
+      <div class="visit-panel" id="contact"><div class="visit-orb"></div><div class="visit-info"><span>BAHR COFFEE HOUSE</span><h3>خلّينا نلتقي.</h3><p>العنوان: أضف عنوان الكافيه هنا</p><p>ساعات العمل: أضف أوقات الدوام</p><p>الهاتف: أضف رقم التواصل</p><a href="mailto:hello@bahr.example" class="contact-link">راسلنا <span>↗</span></a><small>معلومات التواصل أعلاه نصوص تجريبية قابلة للاستبدال.</small></div></div>
     </section>
   </main>
 
   <footer class="footer">
-    <div class="footer-top"><a class="brand" href="#top"><span class="brand-mark">◉</span><span>Autopilot</span></a><span>Ideas in motion.</span><a href="#top">Back to top ↑</a></div>
-    <div class="footer-links"><div><small>EXPLORE</small><a href="#how">How it works</a><a href="#creators">For creators</a><a href="#faq">FAQ</a></div><div><small>FOLLOW</small><a href="#top">Instagram</a><a href="#top">X / Twitter</a><a href="#top">LinkedIn</a></div><div><small>LEGAL</small><a href="#faq">Privacy</a><a href="#faq">Terms</a><a href="#faq">Demo disclaimer</a></div></div>
-    <p class="footer-note">This is an independent visual recreation for demonstration and learning. It is not affiliated with or endorsed by Autopilot. No investment services are offered.</p>
-    <div class="footer-bottom"><span>© 2026 AUTOPILOT CONCEPT</span><span>DESIGNED FOR THE NEXT IDEA.</span></div>
+    <div class="footer-top"><a class="logo" href="#top"><span class="logo-symbol">ب</span><span>بَحـر<small>COFFEE HOUSE</small></span></a><p>خلي اللحظة تاخذ وقتها.</p><a href="#top">للأعلى ↑</a></div>
+    <div class="footer-bottom"><span>© 2026 BAHR COFFEE HOUSE</span><span>MADE FOR GOOD MOMENTS.</span><span>بغداد — العراق</span></div>
   </footer>
   <script src="script.js"></script>
 </body>
